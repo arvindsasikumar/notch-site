@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notch — Gym Workout Tracker</title>
+  <meta name="description" content="A free, local-first gym workout tracker. No accounts, no ads, no fluff. Your data stays on your device.">
+  <meta property="og:title" content="Notch — Gym Workout Tracker">
+  <meta property="og:description" content="Free. Local. No accounts, no ads, no fluff.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://notch.arsakar.com/">
+  <link rel="icon" href="data:,">
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, "Helvetica Neue", Arial, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 4rem 1.25rem 6rem;
+      color: #0a0a0a;
+      background: #fafaf7;
+    }
+    header { margin-bottom: 3rem; }
+    .wordmark {
+      font-size: 1.125rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin: 0;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 6vw, 2.75rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin: 1.5rem 0 1rem;
+    }
+    .hero p.lede {
+      font-size: 1.0625rem;
+      max-width: 32rem;
+      margin: 0 0 2rem;
+    }
+    .pill {
+      display: inline-block;
+      padding: 0.25rem 0.625rem;
+      border: 1px solid #e5e5e2;
+      border-radius: 999px;
+      font-size: 0.8125rem;
+      color: #6e6e6e;
+      margin-right: 0.25rem;
+    }
+    section { margin-top: 3.5rem; }
+    h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #6e6e6e;
+      margin: 0 0 1.25rem;
+    }
+    ul.features {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    ul.features li {
+      padding: 1rem 0;
+      border-top: 1px solid #e5e5e2;
+      display: grid;
+      grid-template-columns: 9rem 1fr;
+      gap: 1rem;
+    }
+    ul.features li:last-child { border-bottom: 1px solid #e5e5e2; }
+    ul.features .label {
+      font-weight: 600;
+      font-size: 0.9375rem;
+    }
+    ul.features .desc {
+      font-size: 0.9375rem;
+      color: #3a3a3a;
+    }
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1px;
+      background: #e5e5e2;
+      border: 1px solid #e5e5e2;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .principles div {
+      background: #fafaf7;
+      padding: 1.25rem;
+    }
+    .principles strong {
+      display: block;
+      font-size: 0.9375rem;
+      margin-bottom: 0.25rem;
+    }
+    .principles span {
+      font-size: 0.875rem;
+      color: #6e6e6e;
+    }
+    footer {
+      margin-top: 5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #e5e5e2;
+      font-size: 0.875rem;
+      color: #6e6e6e;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: space-between;
+    }
+    a { color: inherit; }
+    a:hover { text-decoration-thickness: 2px; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #f5f5f5; background: #000; }
+      .pill, ul.features li, ul.features li:last-child, footer { border-color: #1f1f1f; }
+      .pill, h2, ul.features .desc, .principles span, footer { color: #8a8a8a; }
+      ul.features .desc { color: #c8c8c8; }
+      .principles { background: #1f1f1f; border-color: #1f1f1f; }
+      .principles div { background: #0e0e0e; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="wordmark">Notch</p>
+  </header>
+
+  <section class="hero">
+    <span class="pill">Free</span>
+    <span class="pill">iOS &amp; Android</span>
+    <span class="pill">Coming soon</span>
+    <h1>A gym workout tracker that just tracks workouts.</h1>
+    <p class="lede">No accounts. No subscriptions. No ads. No streaks pestering you. Every set you log lives on your device, and only your device.</p>
+  </section>
+
+  <section>
+    <h2>Principles</h2>
+    <div class="principles">
+      <div><strong>Local-first</strong><span>Zero network calls. Your data never leaves the phone.</span></div>
+      <div><strong>Free, always</strong><span>No paywalls. No "pro" tier. No upsells, ever.</span></div>
+      <div><strong>No engagement loops</strong><span>No streaks, badges, push reminders, or social.</span></div>
+      <div><strong>Yours to take</strong><span>One-tap export of every workout as portable JSON.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What's in it</h2>
+    <ul class="features">
+      <li><span class="label">Log workouts</span><span class="desc">Grouped by muscle group — chest, back, legs, shoulders, biceps, triceps, core, cardio.</span></li>
+      <li><span class="label">Five exercise types</span><span class="desc">Weight + reps, bodyweight + reps (with optional added weight), distance + time, distance, time.</span></li>
+      <li><span class="label">Progression analytics</span><span class="desc">Estimated 1RM, top set, total volume, reps over time. Adjustable date ranges.</span></li>
+      <li><span class="label">Calendar view</span><span class="desc">Month grid with muscle-group dots showing what you trained each day.</span></li>
+      <li><span class="label">Body &amp; custom metrics</span><span class="desc">Body weight, calories, plus any numeric metric you define.</span></li>
+      <li><span class="label">Per-exercise rest timers</span><span class="desc">And per-set partial reps, exercise variations, location tagging, daily notes.</span></li>
+      <li><span class="label">JSON export &amp; import</span><span class="desc">Full data portability. Your history, in a file you control.</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>© Arvind Sasikumar</span>
+    <span>
+      <a href="https://notch-privacy-policy.arsakar.com">Privacy</a>
+      &nbsp;·&nbsp;
+      <a href="mailto:me@arsakar.com">Contact</a>
+    </span>
+  </footer>
+</body>
+</html>
